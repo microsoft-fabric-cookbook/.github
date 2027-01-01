@@ -18,4 +18,8 @@ The recipes also cover real-time events, AI applications, and the choices behind
 
 ## About the authors
 
-[Rana Singh](https://github.com/ranadeepsingh) works on AI and data at Microsoft Fabric. [JP Behera](https://github.com/jpbehera) works at Microsoft. In this independent cookbook, they use the same small set of orders across workloads so you can check each result by hand and see where a discrepancy first appears.
+[Rana Singh](https://github.com/ranadeepsingh), former AI Engineering Manager at Microsoft Fabric, led work on products including the Osmos agent, AI Functions, and SynapseML.
+
+[JP Behera](https://github.com/jpbehera) is the Principal Solutions Architect for Microsoft Fabric.
+
+In this independent cookbook, the authors use the same small set of orders across workloads so you can check each result by hand and see where a discrepancy first appears.
