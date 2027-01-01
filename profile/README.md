@@ -2,7 +2,7 @@
 
 # Microsoft Fabric Cookbook
 
-**Coming soon** · A practical guide by [Ranadeep Singh](https://github.com/ranadeepsingh)
+**Coming soon** · A practical guide by [Rana Singh](https://github.com/ranadeepsingh) and [JP Behera](https://github.com/jpbehera)
 
 Ten order records arrive. One is a duplicate. Another has a problem. Which eight should count toward revenue, and how can you tell whether tomorrow’s refresh will count them twice?
 
@@ -16,6 +16,6 @@ That question runs through the book. Start with a small batch of synthetic order
 
 The recipes also cover real-time events, AI applications, and the choices behind a governed data platform. Each starts with a task and gives you a result to check. Companion code and sample data are planned for a separate release.
 
-## About the author
+## About the authors
 
-[Ranadeep Singh](https://github.com/ranadeepsingh) works on AI and data at Microsoft Fabric. In this independent cookbook, he uses the same small set of orders across workloads so you can check each result by hand and see where a discrepancy first appears.
+[Rana Singh](https://github.com/ranadeepsingh) works on AI and data at Microsoft Fabric. [JP Behera](https://github.com/jpbehera) works at Microsoft. In this independent cookbook, they use the same small set of orders across workloads so you can check each result by hand and see where a discrepancy first appears.
